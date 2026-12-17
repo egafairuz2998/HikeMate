@@ -1,0 +1,17 @@
+# File konfigurasi lokal
+.env
+
+# File sementara
+*.log
+*.tmp
+
+# Backup
+*.bak
+*.old
+
+# File sistem
+Thumbs.db
+.DS_Store
+
+# Database lokal
+database.sql
